@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew Haven | About Us</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Botpress CSS -->
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">BREW<span>HAVEN.</span></a>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <a href="menu.html" class="nav-btn">Order Now</a>
+
+    </header>
+
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+
+        <p class="tagline">GET TO KNOW US</p>
+
+        <h1>More Than Just <span>Coffee.</span></h1>
+
+        <p>A place where every cup creates a beautiful moment.</p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+                alt="Cozy coffee shop"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <p class="tagline">OUR STORY</p>
+
+            <h2>Welcome to Brew Haven</h2>
+
+            <p>
+                Brew Haven was created with one simple idea:
+                to bring people together through the love of coffee.
+            </p>
+
+            <p>
+                We believe that great coffee is more than just a drink.
+                It is a moment to relax, connect, and enjoy life.
+                Every cup is carefully prepared using quality ingredients
+                and served with passion.
+            </p>
+
+            <a href="menu.html" class="primary-btn">
+                Discover Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION AND VISION -->
+    <section class="mission-section">
+
+        <div class="mission-card">
+
+            <h2>Our Mission</h2>
+
+            <p>
+                To serve quality coffee and create a welcoming
+                space where everyone feels at home.
+            </p>
+
+        </div>
+
+        <div class="mission-card">
+
+            <h2>Our Vision</h2>
+
+            <p>
+                To become a favorite coffee destination known
+                for great taste, comfort, and memorable experiences.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>BREW HAVEN.</h2>
+
+        <p>Good coffee. Great moments.</p>
+
+        <p class="copyright">
+            © 2026 Brew Haven. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- WEBSITE JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+    <!-- BOTPRESS CHATBOT -->
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/d9e2816f-890a-47c9-9a29-df52addec767/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "d9e2816f-890a-47c9-9a29-df52addec767"
+                })
+            )
+            .catch((error) => {
+                console.error("Botpress loading error:", error);
+            });
+
+    </script>
+
+</body>
+</html>

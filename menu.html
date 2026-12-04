@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BREW HAVEN | Coffee Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Botpress CSS -->
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <div class="logo">BREW <span>HAVEN</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button type="button" class="nav-btn" id="orderNowBtn">
+            Order Now
+        </button>
+
+    </header>
+
+
+    <!-- MENU HERO -->
+    <section class="menu-hero">
+
+        <div class="menu-hero-content">
+
+            <p class="section-subtitle">FRESHLY BREWED FOR YOU</p>
+
+            <h1>Our Coffee Menu</h1>
+
+            <p>
+                Discover your favorite coffee and enjoy every sip
+                with the perfect blend of flavor and comfort.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOT COFFEE -->
+    <section class="menu-section">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">WARM AND COMFORTING</p>
+
+            <h2>Hot Coffee</h2>
+
+        </div>
+
+        <div class="coffee-grid">
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="Americano Coffee">
+
+                <div class="coffee-info">
+
+                    <h3>Americano</h3>
+
+                    <p class="coffee-price">₱100</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A smooth and bold coffee made with espresso and hot water.</p>
+
+                            <p><strong>Ingredients:</strong> Espresso and hot water.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Americano" data-price="100">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Americano">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600" alt="Cappuccino Coffee">
+
+                <div class="coffee-info">
+
+                    <h3>Cappuccino</h3>
+
+                    <p class="coffee-price">₱140</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A rich espresso drink topped with steamed milk and creamy foam.</p>
+
+                            <p><strong>Ingredients:</strong> Espresso, steamed milk, and milk foam.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Cappuccino" data-price="140">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Cappuccino">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Cafe Latte">
+
+                <div class="coffee-info">
+
+                    <h3>Café Latte</h3>
+
+                    <p class="coffee-price">₱130</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A smooth espresso blended with steamed milk and a light layer of foam.</p>
+
+                            <p><strong>Ingredients:</strong> Espresso and steamed milk.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Café Latte" data-price="130">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Café Latte">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ICED COFFEE -->
+    <section class="menu-section iced-section">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">COOL AND REFRESHING</p>
+
+            <h2>Iced Coffee</h2>
+
+        </div>
+
+        <div class="coffee-grid">
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Iced Latte">
+
+                <div class="coffee-info">
+
+                    <h3>Iced Latte</h3>
+
+                    <p class="coffee-price">₱130</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A refreshing espresso drink mixed with cold milk and ice.</p>
+
+                            <p><strong>Ingredients:</strong> Espresso, cold milk, and ice.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Iced Latte" data-price="130">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Iced Latte">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="Cold Brew">
+
+                <div class="coffee-info">
+
+                    <h3>Cold Brew</h3>
+
+                    <p class="coffee-price">₱150</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A naturally smooth coffee slowly brewed in cold water.</p>
+
+                            <p><strong>Ingredients:</strong> Coffee grounds, cold water, and ice.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Cold Brew" data-price="150">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Cold Brew">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="coffee-card">
+
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600" alt="Iced Mocha">
+
+                <div class="coffee-info">
+
+                    <h3>Iced Mocha</h3>
+
+                    <p class="coffee-price">₱145</p>
+
+                    <div class="coffee-actions">
+
+                        <button type="button" class="secondary-btn view-details">
+                            View Details
+                        </button>
+
+                        <div class="coffee-details">
+
+                            <p>A delicious combination of espresso, chocolate, milk, and ice.</p>
+
+                            <p><strong>Ingredients:</strong> Espresso, chocolate, milk, and ice.</p>
+
+                        </div>
+
+                        <button type="button" class="add-to-cart" data-name="Iced Mocha" data-price="145">
+                            Add to Cart
+                        </button>
+
+                        <button type="button" class="order-coffee" data-name="Iced Mocha">
+                            Order Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+    <section class="shopping-cart" id="shoppingCart">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">YOUR SELECTED COFFEE</p>
+
+            <h2>Shopping Cart</h2>
+
+        </div>
+
+        <div class="cart-customer">
+
+            <label for="cartCustomerName">Customer Name</label>
+
+            <input
+                type="text"
+                id="cartCustomerName"
+                placeholder="Enter the name of the customer"
+            >
+
+        </div>
+
+        <div id="cartItems">
+
+            <p>Your cart is empty.</p>
+
+        </div>
+
+        <div class="cart-summary">
+
+            <h3>Total: <span id="cartTotal">₱0.00</span></h3>
+
+            <div class="cart-buttons">
+
+                <button type="button" id="checkoutBtn">
+                    Checkout
+                </button>
+
+                <button type="button" id="clearCartBtn">
+                    Clear Cart
+                </button>
+
+            </div>
+
+            <p id="cartMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORDER MODAL -->
+    <div class="order-modal" id="orderModal">
+
+        <div class="order-content">
+
+            <button type="button" class="close-order" id="closeOrderBtn">
+                &times;
+            </button>
+
+            <h2>Place Your Order</h2>
+
+            <p>Choose your favorite coffee and enjoy!</p>
+
+            <form id="orderForm">
+
+                <label for="customerName">Your Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="coffeeChoice">Select Coffee</label>
+
+                <select id="coffeeChoice" required>
+
+                    <option value="" disabled selected>
+                        Choose your coffee
+                    </option>
+
+                    <option value="100" data-name="Americano">Americano - ₱100</option>
+                    <option value="140" data-name="Cappuccino">Cappuccino - ₱140</option>
+                    <option value="130" data-name="Café Latte">Café Latte - ₱130</option>
+                    <option value="130" data-name="Iced Latte">Iced Latte - ₱130</option>
+                    <option value="150" data-name="Cold Brew">Cold Brew - ₱150</option>
+                    <option value="145" data-name="Iced Mocha">Iced Mocha - ₱145</option>
+
+                </select>
+
+                <label for="quantity">Quantity</label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    min="1"
+                    value="1"
+                    required
+                >
+
+                <div class="order-total">
+
+                    <h3>
+                        Total:
+                        <span id="orderTotal">₱0.00</span>
+                    </h3>
+
+                </div>
+
+                <button type="submit" class="nav-btn">
+                    Confirm Order
+                </button>
+
+                <p id="orderStatus"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- CHECKOUT SUCCESS POPUP -->
+    <div class="checkout-modal" id="checkoutModal">
+
+        <div class="checkout-content">
+
+            <div class="success-icon">✓</div>
+
+            <h2>Thank You!</h2>
+
+            <p class="thank-you-name" id="thankYouName"></p>
+
+            <p class="thank-you-message">
+                Your order has been successfully placed.
+                We appreciate your choosing Brew Haven!
+            </p>
+
+            <div class="checkout-receipt">
+
+                <h3>Order Summary</h3>
+
+                <div id="checkoutOrderSummary"></div>
+
+                <div class="receipt-total">
+
+                    <strong>Total Payment:</strong>
+
+                    <strong id="checkoutFinalTotal">₱0.00</strong>
+
+                </div>
+
+            </div>
+
+            <button type="button" id="closeCheckoutBtn">
+                Done
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="logo">BREW <span>HAVEN</span></div>
+
+        <p>Freshly brewed coffee, made with love.</p>
+
+        <p>&copy; 2026 Brew Haven Coffee Shop. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- WEBSITE JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+    <!-- BOTPRESS CHATBOT -->
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/d9e2816f-890a-47c9-9a29-df52addec767/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "d9e2816f-890a-47c9-9a29-df52addec767"
+                })
+            )
+            .catch((error) => {
+                console.error("Botpress loading error:", error);
+            });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Brew Haven</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Botpress CSS -->
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">BREW<span>HAVEN.</span></a>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+
+        </nav>
+
+        <a href="menu.html" class="nav-btn">Order Now</a>
+
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="page-hero">
+
+        <h1>Get In Touch</h1>
+
+        <p>
+            We'd love to hear from you.
+            Visit us or send us a message!
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <h2>Visit Our Coffee Shop</h2>
+
+            <p>
+                We are always happy to serve you a freshly brewed
+                cup of coffee. Come and enjoy the warm atmosphere
+                of Brew Haven!
+            </p>
+
+
+            <div class="info-item">
+
+                <h3>Our Location</h3>
+
+                <p>Sta. Cruz, Davao del Sur, Philippines</p>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <h3>Email Address</h3>
+
+                <p>
+                    <a href="mailto:udalangelo@gmail.com">
+                        udalangelo@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <h3>Contact Number</h3>
+
+                <p>
+                    <a href="tel:09674481289">
+                        09674481289
+                    </a>
+                </p>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <h3>Opening Hours</h3>
+
+                <p>Monday - Sunday</p>
+
+                <p>8:00 AM - 9:00 PM</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <label for="email">Your Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label for="subject">Subject</label>
+
+                <select id="subject" name="subject" required>
+
+                    <option value="" disabled selected>
+                        Select a subject
+                    </option>
+
+                    <option value="Coffee Order Inquiry">
+                        Coffee Order Inquiry
+                    </option>
+
+                    <option value="Product Feedback">
+                        Product Feedback
+                    </option>
+
+                    <option value="Reservation">
+                        Reservation
+                    </option>
+
+                    <option value="General Inquiry">
+                        General Inquiry
+                    </option>
+
+                    <option value="Complaint">
+                        Complaint
+                    </option>
+
+                </select>
+
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+                <p id="formStatus"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Brew Haven Coffee Shop.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- WEBSITE JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+    <!-- BOTPRESS CHATBOT -->
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/d9e2816f-890a-47c9-9a29-df52addec767/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "d9e2816f-890a-47c9-9a29-df52addec767"
+                })
+            )
+            .catch((error) => {
+                console.error("Botpress loading error:", error);
+            });
+
+    </script>
+
+</body>
+</html>

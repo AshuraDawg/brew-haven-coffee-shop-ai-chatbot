@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew Haven | Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Botpress CSS -->
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">BREW<span>HAVEN.</span></a>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button type="button" class="nav-btn" id="orderNowBtn">
+            Order Now
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="tagline">FRESHLY BREWED, JUST FOR YOU</p>
+
+                <h1>
+                    Start Your Day<br>
+                    With A Perfect<br>
+                    <span>Cup Of Coffee.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover the perfect blend of rich flavors,
+                    quality beans, and cozy moments at Brew Haven.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="menu.html" class="primary-btn">
+                        Explore Menu
+                    </a>
+
+                    <a href="about.html" class="secondary-btn">
+                        Our Story
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900"
+                    alt="Freshly brewed coffee"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED COFFEE -->
+        <section class="featured">
+
+            <div class="section-heading">
+
+                <p class="tagline">OUR FAVORITES</p>
+
+                <h2>Popular Coffee</h2>
+
+                <p>Made with passion. Served with love.</p>
+
+            </div>
+
+            <div class="coffee-grid">
+
+                <div class="coffee-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                        alt="Iced Latte"
+                    >
+
+                    <h3>Iced Latte</h3>
+
+                    <p>Refreshing coffee with a smooth taste.</p>
+
+                    <span>₱130</span>
+
+                </div>
+
+                <div class="coffee-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600"
+                        alt="Cappuccino"
+                    >
+
+                    <h3>Cappuccino</h3>
+
+                    <p>Rich espresso with creamy milk foam.</p>
+
+                    <span>₱140</span>
+
+                </div>
+
+                <div class="coffee-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600"
+                        alt="Café Latte"
+                    >
+
+                    <h3>Café Latte</h3>
+
+                    <p>Perfect balance of espresso and milk.</p>
+
+                    <span>₱130</span>
+
+                </div>
+
+            </div>
+
+            <div class="center-btn">
+
+                <a href="menu.html" class="primary-btn">
+                    View Full Menu
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ORDER MODAL -->
+    <div class="order-modal" id="orderModal">
+
+        <div class="order-content">
+
+            <button type="button" class="close-order" id="closeOrder">
+                &times;
+            </button>
+
+            <h2>Place Your Order</h2>
+
+            <p>Choose your favorite coffee from Brew Haven.</p>
+
+            <form id="orderForm">
+
+                <label for="customerName">Your Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="coffeeChoice">Select Coffee</label>
+
+                <select id="coffeeChoice" required>
+
+                    <option value="" disabled selected>
+                        Choose your coffee
+                    </option>
+
+                    <option value="130" data-name="Iced Latte">
+                        Iced Latte - ₱130
+                    </option>
+
+                    <option value="140" data-name="Cappuccino">
+                        Cappuccino - ₱140
+                    </option>
+
+                    <option value="130" data-name="Café Latte">
+                        Café Latte - ₱130
+                    </option>
+
+                </select>
+
+                <label for="quantity">Quantity</label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    min="1"
+                    max="99"
+                    value="1"
+                    required
+                >
+
+                <div class="order-total">
+
+                    <h3>
+                        Total:
+                        <span id="orderTotal">₱0.00</span>
+                    </h3>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Confirm Order
+                </button>
+
+                <p id="orderStatus"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>BREW HAVEN.</h2>
+
+        <p>Good coffee. Great moments.</p>
+
+        <p class="copyright">
+            © 2026 Brew Haven. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- WEBSITE JAVASCRIPT -->
+    <script src="script.js"></script>
+
+
+    <!-- BOTPRESS CHATBOT -->
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/d9e2816f-890a-47c9-9a29-df52addec767/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "d9e2816f-890a-47c9-9a29-df52addec767"
+                })
+            )
+            .catch((error) => {
+                console.error("Botpress loading error:", error);
+            });
+
+    </script>
+
+</body>
+</html>
